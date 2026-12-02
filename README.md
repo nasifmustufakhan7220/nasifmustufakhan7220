@@ -98,17 +98,17 @@
 
 <!-- ===================== CURRENTLY LEARNING ===================== -->
 
-<h2>📚 CURRENTLY Building Full-Stack Projects With:</h2>
+<h2>📚 CURRENTLY BUILDING FULL-STACK PROJECTS WITH:</h2>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs" height="48" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,mongodb,tailwind" height="48" />
   <img src="https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/Open_Code-000000?style=for-the-badge&logo=opencode&logoColor=white" height="48" />
 </p>
  
 
 - TypeScript
 - Better Auth
-- Next.js
 - Next.js
 - MongoDB
 - Tailwind.css
