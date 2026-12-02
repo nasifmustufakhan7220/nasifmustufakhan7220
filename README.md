@@ -24,8 +24,8 @@
 
 <h2>🚀 ABOUT ME:</h2>
 
-- 🔭 Currently learning **JavaScript, TypeScript, React, Node.js & MERN Stack**
-- 🌱 Currently focusing on **TypeScript & React**
+- 🔭 Currently learning **JavaScript, TypeScript, React, Node.js Next.js ,& MERN Stack**
+- 🌱 Currently focusing on **TypeScript & Building Full-stack projects**
 - 💻 Building projects to strengthen my **web development fundamentals**
 - 🤖 Exploring **AI-Assisted Development & AI-Driven Engineering**
 - 📚 Improving my skills through **problem solving and hands-on projects**
@@ -98,7 +98,7 @@
 
 <!-- ===================== CURRENTLY LEARNING ===================== -->
 
-<h2>📚 CURRENTLY LEARNING:</h2>
+<h2>📚 CURRENTLY Building Full-Stack Projects With:</h2>
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs" height="48" />
@@ -107,12 +107,13 @@
  
 
 - TypeScript
-- React
-- Better Auth(Basic)
+- Better Auth
 - Next.js
-- MERN Stack(React/ Next.js)
-- AI-Assisted Coding
-- AI-Driven Web Engineering
+- Next.js
+- MongoDB
+- Tailwind.css
+- Framer-motion
+- AI-Assisted Coding with Opencode
 
 ---
 
