@@ -101,11 +101,10 @@
 <h2>📚 CURRENTLY LEARNING:</h2>
 
 <p align="left">
-
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,betterauth" />
- 
-
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs" height="48" />
+  <img src="https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white" height="48" />
 </p>
+ 
 
 - TypeScript
 - React
